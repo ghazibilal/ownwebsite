@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<base href="../" />
+<title>Creative Operations Case Study: Leading a Remote E-commerce Creative Team | Ghazi Bilal</title>
+<meta name="description" content="How Ghazi Bilal built a creative QA and task system for Tops &amp; Bottoms USA, a Chicago sneaker retailer: remote team, daily email, app, website and Amazon content, and AI product images that stay accurate.">
+<meta property="og:title" content="Creative Operations Case Study: Leading a Remote E-commerce Creative Team | Ghazi Bilal">
+<meta property="og:description" content="How Ghazi Bilal built a creative QA and task system for Tops &amp; Bottoms USA, a Chicago sneaker retailer: remote team, daily email, app, website and Amazon content, and AI product images that stay accurate.">
+<meta property="og:image" content="https://ghazibilal.com/img/TB_team_lead.webp">
+<meta property="og:url" content="https://ghazibilal.com/work/tops-and-bottoms.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Creative Operations Case Study: Leading a Remote E-commerce Creative Team | Ghazi Bilal">
+<meta name="twitter:description" content="How Ghazi Bilal built a creative QA and task system for Tops &amp; Bottoms USA, a Chicago sneaker retailer: remote team, daily email, app, website and Amazon content, and AI product images that stay accurate.">
+<meta name="twitter:image" content="https://ghazibilal.com/img/TB_team_lead.webp">
+<link rel="icon" href="../img/TB_team_lead.webp" type="image/webp" />
+<link rel="stylesheet" href="../_ds/nocturne-d90e82db-6916-4a9a-a503-7f10bc70e4ae/styles.css" />
+<link rel="stylesheet" href="../site.css?v=3" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you manage a remote creative team across time zones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keep every task in one shared tracker with an owner, due date and status, and write tasks so they need no meeting: screenshot, what is wrong, what to do. Ghazi Bilal runs a Karachi-based team for a Chicago retailer this way, with a short automated daily status brief so the US side and the team see the same priorities."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you QA e-commerce emails and banners before they go live?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use a fixed checklist: price matches the product page, product name matches the colorway, discount code, spelling, sizes and dimensions. At Tops & Bottoms USA this check caught a release banner with the wrong colorway name and a three-price mismatch in one email before customers saw them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you stop AI from getting product details wrong in images?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Describe the product in the prompt, not just upload it: name each detail, explain which side of the product shows which design, say which side faces the camera, and add a checklist the AI must verify before finishing. Then compare the result with real product photos. Ghazi Bilal uses this method for sneaker images where the inner and outer sides of a shoe have different designs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does a creative lead do at an e-commerce brand?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Briefs the team, reviews every deliverable, keeps the brand consistent across website, app, email, marketplaces and social, and builds the systems (trackers, QA checks, calendars) that make the work visible to management."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you write a website change request a developer can act on?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One task per row with a screenshot, a one-line description of what is wrong, what the result should be, the page it is on and the owner. Avoid notes like \"fix typo\" or \"size adjustment\" without context."
+      }
+    }
+  ]
+}
+</script>
+<style>
+.case-intro{padding:calc(2*var(--leading)) 0}
+.case-back{display:inline-block;margin-bottom:var(--leading);font-size:13px;color:var(--color-accent)}
+.case-title{max-width:22ch}
+.case-subline{margin-top:var(--space-4)}
+.case-tags{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--leading)}
+.case-overview{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:var(--leading);align-items:start;margin-top:calc(1.5*var(--leading))}
+.case-cover{aspect-ratio:16/9}
+.case-cover>img{display:block;width:100%;height:100%;object-fit:cover}
+.case-summary{padding:var(--space-6);border-radius:var(--radius-lg);background:color-mix(in srgb,var(--color-surface) 70%,transparent);box-shadow:var(--shadow-sm)}
+.case-summary h2{margin:0 0 var(--space-4);font-size:20px}
+.case-summary dl{display:grid;gap:var(--space-4);margin:0}
+.case-summary dt{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--color-accent)}
+.case-summary dd{margin:4px 0 0;font-size:14px;line-height:1.55;color:color-mix(in srgb,var(--color-text) 78%,transparent)}
+.case-content{padding-top:calc(2*var(--leading))}
+.case-article{max-width:820px;margin:0 auto;display:grid;gap:calc(2*var(--leading))}
+.case-section h2{margin:0 0 var(--space-4);font-size:clamp(25px,3vw,36px);line-height:1.12;letter-spacing:-.02em}
+.case-section h3{margin:0 0 var(--space-3);font-size:19px;line-height:1.3}
+.case-section p{margin:0 0 var(--space-4);font-size:15.5px;line-height:1.7;color:color-mix(in srgb,var(--color-text) 80%,transparent)}
+.case-section p:last-child{margin-bottom:0}
+.case-section ul{display:grid;gap:var(--space-3);margin:var(--space-4) 0 0;padding-left:1.25rem}
+.case-section li{padding-left:var(--space-2);font-size:15.5px;line-height:1.65;color:color-mix(in srgb,var(--color-text) 80%,transparent)}
+.case-placeholder{margin:var(--leading) 0}
+.case-placeholder-frame{aspect-ratio:16/9}
+.case-placeholder image-slot{display:block;width:100%;height:100%;aspect-ratio:16/9}
+.case-placeholder figcaption{margin-top:var(--space-2);font-size:12px;color:color-mix(in srgb,var(--color-text) 58%,transparent)}
+.case-faq{display:grid;gap:var(--space-3)}
+.case-faq details{border:1px solid var(--color-divider);border-radius:var(--radius-md);background:color-mix(in srgb,var(--color-surface) 52%,transparent);padding:var(--space-4) var(--space-5)}
+.case-faq summary{cursor:pointer;font-family:var(--font-heading);font-weight:500;line-height:1.45}
+.case-faq summary:focus-visible{outline:2px solid var(--color-accent);outline-offset:4px}
+.case-faq details p{margin:var(--space-3) 0 0}
+.case-cta{padding:0 0 calc(3*var(--leading))}
+.case-cta-card{display:flex;align-items:center;justify-content:space-between;gap:var(--leading);padding:var(--space-6);border-radius:var(--radius-lg);background:color-mix(in srgb,var(--color-surface) 68%,transparent);box-shadow:var(--shadow-sm)}
+.case-cta-link{display:block;width:100%;color:inherit;font-family:var(--font-heading);font-weight:500;font-size:clamp(18px,2.4vw,25px);line-height:1.5}
+.case-cta-link strong{color:var(--color-accent)}
+.case-cta-link:hover{color:var(--color-text)}
+@media (max-width:820px){.case-overview{grid-template-columns:1fr}.case-cta-card{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<nav class="nav">
+<span class="nav-brand"><a href="../index.html" style="color:inherit">Muhammad Bilal (Ghazi)</a></span>
+<div class="nav-links"><a href="../index.html">Home</a><a href="../work.html" aria-current="page">Work</a><a href="../services.html">Services</a><a href="../index.html#about">About</a></div>
+<a class="btn btn-primary" href="../contact.html">Contact</a>
+</nav>
+
+<main>
+<header class="sec case-intro">
+<div class="wrap">
+<a class="case-back" href="../work.html">← Back to selected work</a>
+<span class="kicker inline">Tops &amp; Bottoms USA · Creative operations</span>
+<h1 class="sec-title case-title">How I run creative operations for a Chicago sneaker retailer from Karachi</h1>
+<p class="lede case-subline">Case study · Tops &amp; Bottoms USA · Creative Lead · Sep 2026 – present</p>
+<div class="case-tags" aria-label="Case study topics">
+<span class="tag tag-accent">Creative operations</span>
+<span class="tag tag-neutral">E-commerce QA</span>
+<span class="tag tag-neutral">Remote team</span>
+<span class="tag tag-neutral">Email &amp; app</span>
+<span class="tag tag-neutral">AI product imagery</span>
+</div>
+<div class="case-overview">
+<figure class="photo-frame case-cover"><img src="../img/TB_team_lead.webp" alt="Tops &amp; Bottoms USA creative workspace with sneaker campaign screens" loading="eager" /></figure>
+<aside class="case-summary" aria-labelledby="case-summary-heading">
+<h2 id="case-summary-heading">At a glance</h2>
+<dl>
+<div><dt>Client</dt><dd>Tops &amp; Bottoms USA, sneaker and streetwear retailer (Chicago), Nike, Jordan, adidas and 100+ brands</dd></div>
+<div><dt>My role</dt><dd>Creative Lead, briefing, review and final sign-off</dd></div>
+<div><dt>Team</dt><dd>Remote designers, video editors, content writers and listing designers in Karachi</dd></div>
+<div><dt>Channels</dt><dd>Shopify website, mobile app, Klaviyo email, Amazon listings, Instagram</dd></div>
+<div><dt>Timeline</dt><dd>Sep 2026 – ongoing</dd></div>
+</dl>
+</aside>
+</div>
+</div>
+</header>
+
+<section class="sec case-content">
+<div class="wrap">
+<article class="case-article">
+<section class="case-section">
+<h2>Context</h2>
+<p>Tops &amp; Bottoms ships new content every single day: a daily email, Instagram post and stories, website banners, app updates and Amazon listing images. Sneaker releases have fixed launch times, and Black Friday stacks a full campaign on top of the normal schedule. The work is done by a remote team in Karachi for a US business, so most decisions happen in writing and across a time-zone gap.</p>
+</section>
+
+<section class="case-section">
+<h2>The problem</h2>
+<p>When I joined, the team was producing a lot, but quality depended on who happened to check it.</p>
+<ul>
+<li>Feedback lived in chat threads. Tasks got lost, repeated or finished without anyone confirming.</li>
+<li>Website and app fixes were written as one-line notes ("slider button size", "typo") that a developer could not act on without a call.</li>
+<li>Shoots had stalled, so banners and emails were being made with AI images, which introduced a new kind of error: realistic-looking products with the wrong details.</li>
+<li>In sneaker retail, a small mistake is a public mistake. A wrong colorway name, a wrong price or a typo goes straight to thousands of customers' inboxes.</li>
+</ul>
+</section>
+
+<section class="case-section">
+<h2>What I did</h2>
+<h3>1. Put every channel in one tracker</h3>
+<p>I moved website, app, listings, email and content calendars into one shared task file, each row with an owner, due date and status. Listing folders are tracked from raw upload to approval with turnaround days calculated automatically, so delays show up before someone asks.</p>
+<figure class="case-placeholder">
+<div class="photo-frame case-placeholder-frame"><img src="../img/tb-1.webp" alt="Task tracker" loading="lazy"></div>
+<figcaption>Illustration</figcaption>
+</figure>
+
+<h3>2. Rewrote tasks so they need no meeting</h3>
+<p>Every website and app fix now follows one format: screenshot, what is wrong, what to do, who owns it. Example: "search result showing something else" became "Searching 'Air Bakin' returns a pair of jeans instead of the Nike Air Bakin. Make search match product titles first." I rewrote 18 website tasks and 14 app changes this way.</p>
+<figure class="case-placeholder">
+<div class="photo-frame case-placeholder-frame"><img src="../img/tb-2.webp" alt="Website task sheet" loading="lazy"></div>
+<figcaption>Illustration</figcaption>
+</figure>
+
+<h3>3. Added a pre-launch QA check</h3>
+<p>Nothing goes live until it passes a short checklist: price matches the live product page, product name matches the colorway, discount code is correct, spelling, sizes and dimensions. Real catches from this check:</p>
+<ul>
+<li>A release banner titled "White Cement" while showing the "Bred" colorway, fixed before the launch.</li>
+<li>"Wool Bend" instead of "Wool Blend" in a winter email.</li>
+<li>The same beanie listed at three different prices in one email.</li>
+</ul>
+<figure class="case-placeholder">
+<div class="photo-frame case-placeholder-frame"><img src="../img/tb-3.webp" alt="Release banner QA" loading="lazy"></div>
+<figcaption>Illustration</figcaption>
+</figure>
+
+<h3>4. Made AI product images accurate</h3>
+<p>AI tools redraw products from memory, so they add a second swoosh, copy the outer-side design onto the inner side of a shoe, or put competitor-branded socks on a Nike model. I write prompts that describe the product side by side (outer side vs inner side, which foot shows which side) and add a self-check list inside the prompt. Every AI image is still checked by a human against the real product photos.</p>
+<figure class="case-placeholder">
+<div class="photo-frame case-placeholder-frame"><img src="../img/tb-4.webp" alt="AI shoe image comparison" loading="lazy"></div>
+<figcaption>Illustration</figcaption>
+</figure>
+
+<h3>5. Automated the daily status</h3>
+<p>A short automated brief every evening (Karachi time) summarises what is due, what is late and what is blocked, using the task file and the team's updates, so the next day starts with a plan instead of a catch-up.</p>
+<figure class="case-placeholder">
+<div class="photo-frame case-placeholder-frame"><img src="../img/tb-5.webp" alt="Daily status brief" loading="lazy"></div>
+<figcaption>Illustration</figcaption>
+</figure>
+</section>
+
+<section class="case-section">
+<h2>What changed</h2>
+<ul>
+<li>One source of truth for website, app, email, listings and social instead of chat threads.</li>
+<li>Developers receive tasks they can finish without a call, including 18 rewritten website tasks and 14 app changes.</li>
+<li>Every banner and email is checked against the live site before it is sent.</li>
+<li>AI images are used where shoots are missing, without misrepresenting the product.</li>
+</ul>
+</section>
+
+<section class="case-section">
+<h2>What I’d tell another creative lead</h2>
+<ul>
+<li>Fix the system before the people. Most "careless" mistakes come from unclear briefs and no checkpoint.</li>
+<li>Write every task so a stranger could do it: screenshot, problem, fix, owner.</li>
+<li>Treat AI images like a junior designer's work: useful, fast, and always checked.</li>
+</ul>
+</section>
+
+<section class="case-section" id="faq">
+<h2>FAQ</h2>
+<div class="case-faq">
+<details>
+<summary>How do you manage a remote creative team across time zones?</summary>
+<p>Keep every task in one shared tracker with an owner, due date and status, and write tasks so they need no meeting: screenshot, what is wrong, what to do. Ghazi Bilal runs a Karachi-based team for a Chicago retailer this way, with a short automated daily status brief so the US side and the team see the same priorities.</p>
+</details>
+<details>
+<summary>How do you QA e-commerce emails and banners before they go live?</summary>
+<p>Use a fixed checklist: price matches the product page, product name matches the colorway, discount code, spelling, sizes and dimensions. At Tops &amp; Bottoms USA this check caught a release banner with the wrong colorway name and a three-price mismatch in one email before customers saw them.</p>
+</details>
+<details>
+<summary>How do you stop AI from getting product details wrong in images?</summary>
+<p>Describe the product in the prompt, not just upload it: name each detail, explain which side of the product shows which design, say which side faces the camera, and add a checklist the AI must verify before finishing. Then compare the result with real product photos. Ghazi Bilal uses this method for sneaker images where the inner and outer sides of a shoe have different designs.</p>
+</details>
+<details>
+<summary>What does a creative lead do at an e-commerce brand?</summary>
+<p>Briefs the team, reviews every deliverable, keeps the brand consistent across website, app, email, marketplaces and social, and builds the systems (trackers, QA checks, calendars) that make the work visible to management.</p>
+</details>
+<details>
+<summary>How do you write a website change request a developer can act on?</summary>
+<p>One task per row with a screenshot, a one-line description of what is wrong, what the result should be, the page it is on and the owner. Avoid notes like "fix typo" or "size adjustment" without context.</p>
+</details>
+</div>
+</section>
+</article>
+</div>
+</section>
+
+<section class="case-cta">
+<div class="wrap">
+<div class="case-cta-card">
+<a class="case-cta-link" href="../contact.html">Running a remote creative team and want this kind of system? <strong>Book a call.</strong></a>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="outro">
+<div class="wrap">
+<p class="outro-mark" aria-hidden="true">Muhammad Bilal (Ghazi)</p>
+<hr class="rule" />
+<div class="foot-grid">
+<div>
+<h3 style="font-size:18px;margin:0">Got a brief?</h3>
+<p class="lede" style="font-size:14px;margin-top:var(--space-3)">Tell me the brand, the audience and the deadline.</p>
+<div class="hero-cta"><a class="btn btn-primary" href="../contact.html">Contact</a></div>
+</div>
+<div>
+<div class="foot-nav"><a href="../index.html">Home</a><a href="../work.html">Work</a><a href="../services.html">Services</a><a href="../contact.html">Contact</a></div>
+<div class="foot-nav" style="margin-top:var(--leading);text-transform:none;letter-spacing:0"><a href="https://www.instagram.com/ghazi_bilal/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@ghazimbilal" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/ghazi-bilal-505a16391" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.ghazibilal.com">ghazibilal.com</a></div>
+</div>
+</div>
+<div class="colophon"><span>© 2026 Muhammad Bilal (Ghazi). Karachi 74600, Pakistan.</span><span>+92 332 2091532</span></div>
+</div>
+</footer>
+<script src="../image-slot.js"></script>
+<script src="../_ds/nocturne-d90e82db-6916-4a9a-a503-7f10bc70e4ae/_ds_bundle.js"></script>
+<script src="../site.js?v=3"></script>
+<script src="../player.js"></script>
+</body>
+</html>
